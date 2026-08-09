@@ -26,6 +26,25 @@
 
 ---
 
+## Project Structure
+
+```text
+cinexa/
+├── backend/                # Go Gin REST API & WebSocket server
+│   ├── cmd/                # Entry point for backend server & workers
+│   ├── config/             # Configuration & environment loader
+│   ├── internal/           # Handlers, services, DB models, & Redis locks
+│   └── test/               # Concurrency & integration tests
+├── frontend/               # Vue 3 SPA with Vite & Pinia
+│   ├── src/                # Components, views, & store
+│   ├── nginx.conf          # Nginx configuration for production container
+│   └── Dockerfile          # Multi-stage frontend container build
+├── docker-compose.yml      # Orchestrates Go, Vue, Mongo, & Redis services
+└── README.md               # Documentation
+```
+
+---
+
 ## Quick Start
 
 ### 1. Configure Environment
